@@ -1,0 +1,63 @@
+/* SECTION */
+.stats {
+  padding: 70px 20px;
+  position: relative;
+  overflow: hidden;
+  margin-top: 40px;
+
+  background: 
+    linear-gradient(rgba(15,15,15,0.9), rgba(15,15,15,0.9)),
+    url("https://www.transparenttextures.com/patterns/wood-pattern.png");
+}
+
+.stats::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+
+  opacity: 0.5;
+}
+
+/* CONTAINER */
+.stats-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* SINGLE STAT */
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* NUMBER */
+.stat h2 {
+  font-size: 3rem;
+  color: #ff7a00;   /* 🔥 orange highlight */
+  font-weight: 700;
+  margin: 0;
+}
+
+/* TEXT */
+.stat p {
+  color: #ffffff;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  margin: 0;
+}

@@ -1,0 +1,205 @@
+/* SECTION */
+.purpose {
+  position: relative;
+  overflow: hidden;
+  padding: 80px 20px 70px;
+  padding-bottom: 100px; 
+}
+
+.purpose::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0,113,227,0.15), transparent);
+  top: -100px;
+  left: -100px;
+  filter: blur(80px);
+}
+
+.purpose::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(123,97,255,0.15), transparent);
+  bottom: -100px;
+  right: -100px;
+  filter: blur(80px);
+}
+
+/* HEADING */
+.purpose h2 {
+  text-align: center;        /* center it */
+  font-size: 2.6rem;
+
+  margin-bottom: 40px;       /* reduce gap below */
+  margin-top: 0;             /* remove extra top space */
+
+  color: #111827;
+}
+
+/* CONTAINER */
+.purpose-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;   /* better than space-between */
+  flex-wrap: wrap;
+}
+.purpose-sub {
+  text-align: center;
+  color: #2563eb;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+/* CARD */
+/* base card */
+.purpose-card {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  position: relative;
+
+  flex: 1 1 340px;
+  max-width: 360px;
+
+  border: 1px solid #eef1f5;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.purpose-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: #2563eb;
+  border-top-left-radius: 16px;
+}
+
+/* very subtle hover (optional, not flashy) */
+.purpose-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.06);
+}
+
+/* 🎨 DIFFERENT COLORS */
+.purpose-card:nth-child(1) {
+  background: linear-gradient(145deg, #ffffff, #f0f7ff);
+}
+
+.purpose-card:nth-child(2) {
+  transform: scale(1.08);
+  background: linear-gradient(145deg, #ffffff, #f0f7ff);
+  box-shadow: 0 25px 80px rgba(0,113,227,0.15);
+}
+
+.purpose-card:nth-child(3) {
+  background: linear-gradient(145deg, #ffffff, #f4f0ff);
+}
+
+.purpose-card::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  background: radial-gradient(circle at center, rgba(0,113,227,0.15), transparent 60%);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.purpose-card:hover::after {
+  opacity: 1;
+}
+
+/* ICON (optional) */
+.purpose-card i {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;   /* square, more modern */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f2f6ff;
+  color: #2563eb;   /* refined blue */
+
+  font-size: 20px;
+
+  margin-bottom: 18px;
+}
+/* TITLE */
+.purpose-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #111827;   /* dark neutral, not blue */
+  margin-bottom: 10px;
+}
+
+.purpose-card p {
+  font-size: 0.95rem;
+  color: #6b7280;   /* soft gray */
+  line-height: 1.6;
+}
+
+/* 🔥 HOVER EFFECT */
+.purpose-card:hover {
+  transform: translateY(-12px) scale(1.04);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.15);
+}
+
+/* glow on hover */
+.purpose-card:hover i {
+  background: #0071e3;
+  color: #fff;
+}
+.purpose-card:hover h3 {
+  color: #0071e3;
+}
+.purpose-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+}
+
+/* icon reacts */
+.purpose-card h3 {
+  color: #0071e3;
+  font-weight: 600;
+}
+
+.purpose-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.purpose-card:nth-child(1) { transition-delay: 0.1s; }
+.purpose-card:nth-child(2) { transition-delay: 0.2s; }
+.purpose-card:nth-child(3) { transition-delay: 0.3s; }
+.purpose-card {
+  transition: all 0.3s ease;
+}
+
+.purpose-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+}

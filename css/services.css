@@ -1,0 +1,202 @@
+/* SECTION */
+.services {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+/* HEADING */
+.services h2 {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+  color: #111;
+}
+
+/* WRAPPER (IMPORTANT FOR CENTERING) */
+.services-wrapper {
+  max-width: 1440px;   /* 🔥 gives premium alignment */
+  margin: 0 auto;
+
+  padding-left: 60px;
+  padding-right: 60px;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.services-wrapper {
+  display: flex;
+  justify-content: center; /* 🔥 centers perfectly */
+}
+.prev-btn {
+  left: 10px;
+}
+
+.next-btn {
+  right: 10px;
+}
+
+/* TRACK */
+.services-track {
+  display: flex;
+  gap: 30px;
+
+  justify-content: flex-start;
+  align-items: stretch;
+
+  width: max-content;   /* 🔥 THIS FIXES EDGE TOUCH ISSUE */
+  transition: transform 0.6s ease-in-out;
+}
+
+/* CARD */
+.card {
+  width: 280px;
+  flex: 0 0 335px;   /* 🔥 bigger cards */
+  height: 400px;     /* slightly taller = premium feel */
+
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+
+  flex-shrink: 0;
+
+  background: #eee;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* TITLE */
+.card h3 {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* OVERLAY */
+.card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.2),
+    transparent
+  );
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-5px);
+}
+/* CARD BASE */
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+/* DARK OVERLAY (optional subtle) */
+.card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.2);
+  z-index: 1;
+  transition: 0.3s;
+}
+
+/* WHITE BOX */
+.card-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(40px);
+
+  background: #fff;
+  padding: 18px 22px;
+  border-radius: 8px;
+
+  width: 80%;
+  text-align: center;
+
+  opacity: 0;
+  transition: all 0.4s ease;
+  z-index: 2;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* TITLE */
+.card-overlay h4 {
+  color: #ff6a00;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+/* DESCRIPTION */
+.card-overlay p {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* 🔥 HOVER EFFECT */
+.card:hover .card-overlay {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* OPTIONAL: DARKEN IMAGE ON HOVER */
+.card:hover::before {
+  background: rgba(0,0,0,0.4);
+}
+.card img {
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+/* SMOOTH TRANSITION */
+.card-overlay {
+  transition: all 0.3s ease;
+}
+
+/* 🔥 HOVER ON BOX */
+.card-overlay:hover {
+  background: #111;   /* black */
+}
+
+/* TEXT COLOR CHANGE */
+/* keep heading ALWAYS orange */
+.card-overlay h4 {
+  color: #ff6a00;
+}
+
+/* only paragraph changes */
+.card-overlay:hover p {
+  color: #fff;
+}
+.card-overlay:hover {
+  background: #111;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+.card-overlay {
+  user-select: none;
+  -webkit-user-select: none; /* Chrome, Safari */
+  -ms-user-select: none;     /* Edge */
+}
+

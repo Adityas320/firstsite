@@ -1,0 +1,95 @@
+/* HERO */
+.page-hero {
+  height: 40vh;
+
+  background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("../assets/images/office.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+}
+
+.page-hero h1 {
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
+
+/* SUBTEXT */
+.page-subtext {
+  padding: 40px 80px;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.page-subtext p {
+  max-width: 800px;
+  margin: auto;
+  color: #555;
+}
+/* SECTION */
+.products {
+  padding: 100px 60px;
+  text-align: center;
+  background: #fff;
+}
+
+.products h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.products p {
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.product-card {
+  padding: 30px;
+  border-radius: 15px;
+  background: #f9f9f9;
+
+  text-align: left;
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* HOVER */
+.product-card:hover {
+  background: white;
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.product-card h3 {
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.product-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .products-container {
+    grid-template-columns: 1fr;
+  }
+}

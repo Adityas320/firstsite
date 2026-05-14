@@ -1,0 +1,124 @@
+/* ===== SECTION ===== */
+.office {
+  padding: 70px 20px;
+  text-align: center;
+  background: #f8f9fb;
+}
+
+/* TAG */
+.section-tag {
+  color: #ff6a00;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+/* HEADING */
+.office h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #111;
+}
+
+/* CONTAINER */
+.office-container {
+    
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== CARD ===== */
+.office-card {
+  max-width: 520px;
+  width: 100%;
+
+  padding: 50px 40px;
+  border-radius: 16px;
+
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,106,0,0.05), transparent),
+    radial-gradient(circle at 80% 80%, rgba(0,0,0,0.03), transparent),
+    #f8f9fb;
+  color: #111;
+
+  border: 1px solid rgba(0,0,0,0.05);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  transition: all 0.35s ease;
+
+  position: relative;
+}
+
+/* TOP ACCENT LINE */
+.office-card::before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #ff6a00;
+  margin: 0 auto 20px;
+  border-radius: 2px;
+}
+
+/* TEXT */
+.office-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.office-card p {
+  margin: 8px 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* HIGHLIGHT TEXT */
+.office-card .highlight {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ===== HOVER EFFECT ===== */
+.office-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 25px 60px rgba(0,0,0,0.12),
+    0 0 0 1px rgba(255,106,0,0.15);
+}
+
+/* subtle heading color shift */
+.office-card:hover h3 {
+  color: #ff6a00;
+}
+
+/* ===== ANIMATION ===== */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .office {
+    padding: 70px 15px;
+  }
+
+  .office h2 {
+    font-size: 2rem;
+  }
+
+  .office-card {
+    padding: 40px 25px;
+  }
+}
